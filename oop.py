@@ -21,7 +21,7 @@ class Employee(Human):
 emp1 = Employee(age_chosen=31, job_chosen="consultant", salary_chosen=10000, company_chosen="pwc")
 emp1.eat("sandwitch")
 
-hum = Human()
-hum.eat('burger')
+#hum = Human()
+#hum.eat('burger')
 
 #new comment
