@@ -23,3 +23,5 @@ emp1.eat("sandwitch")
 
 hum = Human()
 hum.eat('burger')
+
+#new comment
